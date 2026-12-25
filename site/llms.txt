@@ -1,0 +1,7 @@
+# Profile Animation Studio (ANI.PY)
+
+> Python 3D Night-Sky Drone Light Show and Truecolor ASCII / Unicode Braille / Matrix / CRT Glitch animation engine with 9 interactive 3D formations, fireworks, water reflections, and MP4/GIF export.
+
+- Live Showcase: https://tejapriyan-profile-animation.vercel.app/
+- Repository: https://github.com/TejaPriyan/profile-animation-studio
+- Author: Teja Priyan (https://github.com/TejaPriyan)

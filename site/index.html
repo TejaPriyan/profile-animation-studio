@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Animation Studio (ANI.PY) · 3D Drone Light Show &amp; Matrix/Braille/CRT Engine</title>
+  <meta
+    name="description"
+    content="Turn any portrait or logo into a 3D Night-Sky Drone Light Show or Truecolor ASCII, Braille, Matrix rain, and CRT glitch animation in Python with 9 interactive 3D formations and MP4/GIF export."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#060914" />
+  <link rel="canonical" href="https://tejapriyan-profile-animation.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tejapriyan-profile-animation.vercel.app/" />
+  <meta property="og:site_name" content="Profile Animation Studio" />
+  <meta property="og:title" content="Profile Animation Studio (ANI.PY) · 3D Drone Show &amp; ASCII/CRT Engine" />
+  <meta
+    property="og:description"
+    content="Interactive Python 3D drone swarm & ASCII/Braille/Matrix/CRT renderer with 9 formations, fireworks, water reflections, and 1080p MP4/GIF exports."
+  />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Profile Animation Studio (ANI.PY)" />
+  <meta
+    name="twitter:description"
+    content="Turn any portrait into a 3D drone light show or Matrix, Braille, and CRT glitch animation in Python."
+  />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Profile Animation Studio (ANI.PY)",
+      "url": "https://tejapriyan-profile-animation.vercel.app/",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Python 3D drone light show and Truecolor ASCII, Unicode Braille, Matrix rain, and cyberpunk CRT glitch animation studio with 9 interactive 3D formations and MP4/GIF export.",
+      "author": { "@type": "Person", "name": "Teja Priyan", "url": "https://github.com/TejaPriyan" }
+    }
+  </script>
+  <style>
+    :root { --bg:#060914; --card:#0d1426; --line:rgba(56,189,248,.18); --cyan:#38bdf8; --text:#f8fafc; --mute:#94a3b8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; line-height:1.6; }
+    a { color:var(--cyan); text-decoration:none; }
+    .wrap { max-width:1120px; margin:0 auto; padding:32px 20px 64px; }
+    .badge { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.06em; padding:4px 10px; border-radius:999px; border:1px solid var(--line); color:var(--cyan); }
+    h1 { font-size:clamp(2rem,4.5vw,3.2rem); line-height:1.1; margin:14px 0 12px; }
+    .lead { color:var(--mute); max-width:72ch; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; margin-top:32px; }
+    figure { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+    figure img, figure video { width:100%; display:block; background:#020617; }
+    figcaption { padding:12px 14px; font-size:13px; color:var(--mute); }
+    figcaption strong { color:var(--text); display:block; margin-bottom:2px; }
+    pre { margin-top:28px; background:#030712; border:1px solid var(--line); border-radius:12px; padding:16px; overflow:auto; font-size:13px; color:#bae6fd; }
+    footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--mute); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">PYTHON 3D DRONE SWARM · ASCII · BRAILLE · MATRIX · CRT</span>
+    <h1>Profile Animation Studio (<code>ANI.PY</code>)</h1>
+    <p class="lead">
+      Turn any portrait or logo into an interactive 3D Night-Sky Drone Light Show (up to 15,000 drones, fireworks, aurora, harbor water reflections) or 24-bit Truecolor ASCII, Braille, Matrix rain, and CRT glitch animation with 1080p MP4 and GIF export.
+    </p>
+
+    <div class="grid">
+      <figure>
+        <video src="/examples/demo_tp_drones.mp4" autoplay loop muted playsinline controls></video>
+        <figcaption><strong>3D Night-Sky Drone Light Show</strong>9 morphing 3D formations (Vortex, Sphere, Heart, Star, DNA Helix, Torus, Wordmark, Portrait).</figcaption>
+      </figure>
+      <figure>
+        <img src="/examples/demo_astronaut_matrix.gif" alt="Astronaut portrait rendered in falling Matrix code rain mode" />
+        <figcaption><strong>Matrix Code Rain Mode</strong>Falling phosphor code streams locking dynamically onto the portrait silhouette.</figcaption>
+      </figure>
+      <figure>
+        <img src="/examples/demo_wolf_braille.gif" alt="Cyber wolf rendered in high-resolution 2x4 Unicode Braille matrix" />
+        <figcaption><strong>2×4 Unicode Braille Matrix</strong>8× sub-pixel Truecolor terminal and GIF renderer with audio equalizer.</figcaption>
+      </figure>
+      <figure>
+        <img src="/examples/demo_portrait_crt.gif" alt="Cyberpunk portrait rendered with CRT scanlines and RGB glitch slices" />
+        <figcaption><strong>Cyberpunk CRT Glitch Mode</strong>RGB chromatic aberration, scanlines, and beat-reactive horizontal slice distortion.</figcaption>
+      </figure>
+    </div>
+
+    <pre><code>git clone https://github.com/TejaPriyan/profile-animation-studio.git
+cd profile-animation-studio
+pip install -r requirements.txt
+python ANI.PY --photo samples/cyber_portrait.jpg --color photo --card</code></pre>
+
+    <footer>
+      <span>© 2026 Teja Priyan · Profile Animation Studio</span>
+      <span><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a> · <a href="https://github.com/TejaPriyan/profile-animation-studio" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+    </footer>
+  </div>
+</body>
+</html>
