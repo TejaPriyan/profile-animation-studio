@@ -1,6 +1,6 @@
-numpy>=1.26.0
-pillow>=10.4.0
-pygame>=2.6.0
-opencv-python>=4.10.0
-imageio>=2.35.0
-imageio-ffmpeg>=0.5.1
+numpy>=2.5.5
+pillow>=13.0.0
+pygame>=2.6.1
+opencv-python>=5.1.0.95
+imageio>=2.39.0
+imageio-ffmpeg>=0.8.2
